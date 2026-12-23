@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ y versiones · Cruzada Omega</title>
+<meta name="description" content="FAQ de Cruzada Omega 0.4.6 con buscador, y notas de las versiones 0.1 a 0.4.6.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cruzada Omega">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="FAQ y versiones · Cruzada Omega">
+<meta property="og:description" content="FAQ de Cruzada Omega 0.4.6 con buscador, y notas de las versiones 0.1 a 0.4.6.">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<meta name="theme-color" content="#04130c">
+<link rel="stylesheet" href="css/fuentes.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>try{if(sessionStorage.getItem("cwo-tr")==="1"){document.documentElement.classList.add("tr-in");sessionStorage.removeItem("cwo-tr");setTimeout(function(){document.documentElement.classList.remove("tr-in")},3500)}}catch(e){}</script>
+</head>
+<body data-page="faq">
+<main>
+<header class="phead" id="p-faq">
+  <div class="hexbg" aria-hidden="true"><i></i></div>
+  <div class="crt" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html" data-tr>Inicio</a> · FAQ y versiones</p>
+    <p class="kick">Archivo de consultas</p>
+    <h1><span class="glx" data-t="FAQ y versiones" aria-hidden="true">FAQ y versiones</span><span class="sr">FAQ y versiones</span></h1>
+    <p class="lead">Las dudas frecuentes de la versión 0.4.6, con buscador, y la historia de los cambios desde el juego original.</p>
+  </div>
+</header>
+<section class="band" aria-label="Preguntas frecuentes y notas de las versiones">
+  <div class="wrap fq">
+    <div class="fq-tabs" role="tablist">
+      <button type="button" class="chip" role="tab" id="fq-t1" aria-controls="fq-p1" aria-selected="true" aria-pressed="true">Preguntas frecuentes</button>
+      <button type="button" class="chip" role="tab" id="fq-t2" aria-controls="fq-p2" aria-selected="false" aria-pressed="false">Notas de las versiones</button>
+    </div>
+    <div id="fq-p1" role="tabpanel" aria-labelledby="fq-t1">
+      <label for="fq-q" class="gl-l">Busca en las FAQ</label>
+      <div class="gl-in"><input id="fq-q" type="search" autocomplete="off" spellcheck="false" placeholder="Por ejemplo: granada, Vigilancia, puerta…" aria-describedby="fq-n"></div>
+      <div class="fq-fil" id="fq-fil" role="group" aria-label="Filtrar por tema"></div>
+      <div class="fq-bar"><p class="note" id="fq-n" aria-live="polite"></p><button type="button" class="fq-all" id="fq-all">Desplegar todas</button></div>
+      <div id="fq-list"></div>
+    </div>
+    <div id="fq-p2" role="tabpanel" aria-labelledby="fq-t2" hidden><div id="fq-notes"></div></div>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap">
+    <div><img src="img/logo.png" alt="Cruzada Omega" width="500" height="45"><p>Versión 0.4.6</p></div>
+    <div>
+      <p><b style="color:var(--ink)">Proyecto fan no oficial · Gratuito · Prohibida su venta.</b></p>
+      <p>Cruzada Estelar, Space Crusade, MB, Games Workshop, Warhammer 40,000 y Citadel son marcas de sus respectivos propietarios; este proyecto no está afiliado a ellos. Contenido original bajo licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>.</p>
+      <p>Música de fondo: <a href="https://pixabay.com/es/music/drones-bajos-sci-fi-ambient-349387/">«Sci-Fi Ambient», de TuneTank</a> (licencia de Pixabay). Efectos de sonido sintetizados para este sitio.</p>
+      <p>Reglas y cartas escritas por personas, con revisión de textos asistida por IA. Imágenes originales, editadas y generadas con IA.</p>
+    </div>
+  </div>
+</footer>
+</main>
+<script src="js/shell.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/contador.js"></script>
+<script data-goatcounter="https://cruzadaomega.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

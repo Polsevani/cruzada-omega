@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glosario · Cruzada Omega</title>
+<meta name="description" content="Buscador del glosario de Cruzada Omega: las palabras de los cuatro libros (Reglas, Misiones, Ataque Eldar y Objetivo Dreadnought) con su definición, libro, página y capítulo.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cruzada Omega">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Glosario · Cruzada Omega">
+<meta property="og:description" content="Buscador del glosario de Cruzada Omega: las palabras de los cuatro libros (Reglas, Misiones, Ataque Eldar y Objetivo Dreadnought) con su definición, libro, página y capítulo.">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<meta name="theme-color" content="#04130c">
+<link rel="stylesheet" href="css/fuentes.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>try{if(sessionStorage.getItem("cwo-tr")==="1"){document.documentElement.classList.add("tr-in");sessionStorage.removeItem("cwo-tr");setTimeout(function(){document.documentElement.classList.remove("tr-in")},3500)}}catch(e){}</script>
+</head>
+<body data-page="glosario">
+<main data-fondo="registro">
+<header class="phead" id="p-glosario">
+  <div class="crt" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html" data-tr>Inicio</a> · Glosario</p>
+    <p class="kick">Archivo de términos</p>
+    <h1><span class="glx" data-t="Glosario" aria-hidden="true">Glosario</span><span class="sr">Glosario</span></h1>
+    <p class="lead">Escribe una palabra y encontrarás su definición tal y como aparece en el glosario de los cuatro libros, con el libro, el capítulo y la página donde se explica.</p>
+  </div>
+</header>
+<section class="band" aria-label="Buscador del glosario">
+  <div class="wrap gl">
+    <div class="gl-box">
+      <label for="gl-q" class="gl-l">Palabra del glosario</label>
+      <div class="gl-in"><input id="gl-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Por ejemplo: Ímpetu, Blip, Tarántula…" aria-controls="gl-sug gl-res" aria-describedby="gl-n"><span class="gl-c" aria-hidden="true"></span></div>
+      <p class="note" id="gl-n"><span id="gl-cnt"></span> palabras de los cuatro libros. Solo se muestran las que existen en el glosario.</p>
+      <ul class="gl-sug" id="gl-sug" role="listbox" aria-label="Coincidencias"></ul>
+    </div>
+    <div class="gl-res" id="gl-res" aria-live="polite"></div>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap">
+    <div><img src="img/logo.png" alt="Cruzada Omega" width="500" height="45"><p>Versión 0.4.6</p></div>
+    <div>
+      <p><b style="color:var(--ink)">Proyecto fan no oficial · Gratuito · Prohibida su venta.</b></p>
+      <p>Cruzada Estelar, Space Crusade, MB, Games Workshop, Warhammer 40,000 y Citadel son marcas de sus respectivos propietarios; este proyecto no está afiliado a ellos. Contenido original bajo licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>.</p>
+      <p>Música de fondo: <a href="https://pixabay.com/es/music/drones-bajos-sci-fi-ambient-349387/">«Sci-Fi Ambient», de TuneTank</a> (licencia de Pixabay). Efectos de sonido sintetizados para este sitio.</p>
+      <p>Reglas y cartas escritas por personas, con revisión de textos asistida por IA. Imágenes originales, editadas y generadas con IA.</p>
+    </div>
+  </div>
+</footer>
+</main>
+<script src="js/shell.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/fondo.js"></script>
+<script src="js/glosario.js"></script>
+<script src="js/contador.js"></script>
+<script data-goatcounter="https://cruzadaomega.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

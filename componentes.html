@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Componentes · Cruzada Omega</title>
+<meta name="description" content="Galería de componentes de Cruzada Omega 0.4.6: cartas, fichas de consulta y troquel con blips y tokens, con filtros por bando, tipo y capítulo, y descarga en PDF.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cruzada Omega">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Componentes · Cruzada Omega">
+<meta property="og:description" content="Galería de componentes de Cruzada Omega 0.4.6: cartas, fichas de consulta y troquel con blips y tokens, con filtros por bando, tipo y capítulo, y descarga en PDF.">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<meta name="theme-color" content="#04130c">
+<link rel="stylesheet" href="css/fuentes.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>try{if(sessionStorage.getItem("cwo-tr")==="1"){document.documentElement.classList.add("tr-in");sessionStorage.removeItem("cwo-tr");setTimeout(function(){document.documentElement.classList.remove("tr-in")},3500)}}catch(e){}</script>
+</head>
+<body data-page="componentes">
+<main>
+<header class="phead" id="p-componentes">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html" data-tr>Inicio</a> · Componentes</p>
+    <p class="kick">Material Omega 0.4.6</p>
+    <h1><span class="glx" data-t="Componentes" aria-hidden="true">Componentes</span><span class="sr">Componentes</span><span class="sub"><span class="sr">Cartas, fichas de consulta y troquel</span><span id="dec" aria-hidden="true">Cartas, fichas de consulta y troquel</span><i class="cur" aria-hidden="true"></i></span></h1>
+    <p class="lead">Todo el material imprimible de la versión 0.4.6. Pulsa una pieza para verla en grande.</p>
+  </div>
+</header>
+<section class="band" aria-label="Galería de componentes">
+  <div class="wrap">
+    <div class="head"><p class="count" id="count" aria-live="polite"></p>
+      <div class="real"><button type="button" class="chip" id="real" aria-pressed="false" title="Muestra cada pieza con su tamaño físico">Escala real</button><button type="button" class="chip" id="cal" hidden>Calibrar pantalla</button></div></div>
+    <div class="tabs" id="f-tab" role="tablist" aria-label="Sección de componentes"></div>
+    <div class="filters">
+      <div class="chips" id="f-bando" role="group" aria-label="Bando"><span>Bando</span></div>
+      <div class="chips" id="f-tipo" role="group" aria-label="Tipo"><span>Tipo</span></div>
+      <div class="chips" id="f-cap" role="group" aria-label="Capítulo"><span>Capítulo</span></div>
+      <div class="chips" id="f-rol" role="group" aria-label="Equipo de"><span>Equipo de</span></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="more"><button class="chip" id="more" hidden>Ver más</button></p>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap">
+    <div><img src="img/logo.png" alt="Cruzada Omega" width="500" height="45"><p>Versión 0.4.6</p></div>
+    <div>
+      <p><b style="color:var(--ink)">Proyecto fan no oficial · Gratuito · Prohibida su venta.</b></p>
+      <p>Cruzada Estelar, Space Crusade, MB, Games Workshop, Warhammer 40,000 y Citadel son marcas de sus respectivos propietarios; este proyecto no está afiliado a ellos. Contenido original bajo licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>.</p>
+      <p>Música de fondo: <a href="https://pixabay.com/es/music/drones-bajos-sci-fi-ambient-349387/">«Sci-Fi Ambient», de TuneTank</a> (licencia de Pixabay). Efectos de sonido sintetizados para este sitio.</p>
+      <p>Reglas y cartas escritas por personas, con revisión de textos asistida por IA. Imágenes originales, editadas y generadas con IA.</p>
+    </div>
+  </div>
+</footer>
+</main>
+<dialog id="calib" aria-labelledby="cal-t"><form method="dialog"><h2 id="cal-t">Calibrar la escala real</h2>
+  <p>Apoya una tarjeta bancaria (85,6 × 54 mm) sobre la pantalla y ajusta el control hasta que el rectángulo tenga exactamente su tamaño.</p>
+  <div class="cal-box"><div id="cal-rect" aria-hidden="true"></div></div>
+  <label class="cal-r">Tamaño<input type="range" id="cal-k" min="2.5" max="6" step="0.005"></label>
+  <p class="cal-n" id="cal-n"></p>
+  <div class="act"><button class="chip" type="button" id="cal-reset">Valor por defecto</button><button class="chip" value="ok">Listo</button></div></form></dialog>
+<dialog id="lb" aria-labelledby="lb-t">
+  <button class="x" id="lb-x" aria-label="Cerrar">×</button>
+  <div class="lb">
+    <div class="big"><img id="lb-img" alt=""></div>
+    <div>
+      <h3 id="lb-t"></h3>
+      <dl id="lb-d"></dl>
+      <div class="acts"><button class="btn" id="lb-flip" type="button">Ver reverso</button><a class="btn solid" id="lb-dl" href="index.html#descargas" data-tr>Ir a su descarga</a></div>
+    </div>
+  </div>
+</dialog>
+<script src="js/shell.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/componentes.js"></script>
+<script src="js/contador.js"></script>
+<script data-goatcounter="https://cruzadaomega.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+{
+ "nota": "id = identificador del archivo en Drive; vacío = pendiente de subir",
+ "drive": "https://drive.google.com/drive/folders/1Bui9tCsr_aqHlOWl7sr5g2HeHTFA3rye",
+ "grupos": [
+  {
+   "t": "Libro de Reglas",
+   "s": "PDF",
+   "b": [
+    {
+     "n": "Ligero",
+     "mb": 13,
+     "id": "1b-AJazz9DCi-oyr3zh5sUmU2RvLbN5Cp",
+     "u": "Pantalla"
+    },
+    {
+     "n": "Alta calidad",
+     "mb": 60,
+     "id": "15Eoht3hbSk8exKEX6YRvvA7JZdlpvESK",
+     "u": "Imprimir"
+    }
+   ],
+   "k": "reglas"
+  },
+  {
+   "t": "Libro de Misiones",
+   "s": "PDF",
+   "b": [
+    {
+     "n": "Ligero",
+     "mb": 23,
+     "id": "1jp0JijmUsAZ3jIgF73igCPIASI_ndpUI",
+     "u": "Pantalla"
+    },
+    {
+     "n": "Alta calidad",
+     "mb": 40,
+     "id": "1ZgmsgYuig7cfGAnbCSDn-Zf2o3kSJBe-",
+     "u": "Imprimir"
+    }
+   ],
+   "k": "misiones"
+  },
+  {
+   "t": "Ataque Eldar",
+   "s": "Expansión · PDF",
+   "b": [
+    {
+     "n": "Ligero",
+     "mb": 11,
+     "id": "1H4LW9VStwkGiUB8YRnRKw82lyRzmzzrQ",
+     "u": "Pantalla"
+    },
+    {
+     "n": "Alta calidad",
+     "mb": 56,
+     "id": "1dWsFn_524AN7DxtLXEdGfRFO9_vyyDMJ",
+     "u": "Imprimir"
+    }
+   ],
+   "k": "eldar"
+  },
+  {
+   "t": "Objetivo Dreadnought",
+   "s": "Expansión · PDF",
+   "b": [
+    {
+     "n": "Ligero",
+     "mb": 11,
+     "id": "1L-j6ATbR_lYws6kt5qJSAQ7oIAqFTy3f",
+     "u": "Pantalla"
+    },
+    {
+     "n": "Alta calidad",
+     "mb": 57,
+     "id": "1o_SivS4z3BfYoF7t1HoUbKqwkIbWzfgV",
+     "u": "Imprimir"
+    }
+   ],
+   "k": "dreadnought"
+  },
+  {
+   "t": "Hojas de jugador",
+   "s": "8 hojas: Marines, Eldar y Alien",
+   "b": [
+    {
+     "n": "Clásica",
+     "u": "ZIP",
+     "mb": 0.7,
+     "id": "1pk-5pA7okSlGdQst-QSzUZAOchFYl_Ui"
+    },
+    {
+     "n": "Temática",
+     "u": "ZIP",
+     "mb": 1,
+     "id": "1phyS6Fe1B3kF-cDjJ1VV_HcvJuLJzuxU"
+    }
+   ],
+   "k": "hojas"
+  },
+  {
+   "t": "Hojas resumen",
+   "s": "6 hojas: reglas, cartas y expansiones",
+   "b": [
+    {
+     "n": "Clásica",
+     "u": "ZIP",
+     "mb": 0.7,
+     "id": "1xZKHp5vV-sYs7iu1Cnxc_rW3leiHf0XP"
+    },
+    {
+     "n": "Temática",
+     "u": "ZIP",
+     "mb": 1,
+     "id": "1sSapUPCwrThFD6gJDocJZr994_FfelhF"
+    }
+   ],
+   "k": "resumen"
+  },
+  {
+   "t": "Blips, Refuerzos y tokens",
+   "s": "Troquel · 5 láminas",
+   "b": [
+    {
+     "n": "Redondo",
+     "u": "ZIP",
+     "mb": 30,
+     "id": "16NvYhtG3hCVSd6Rs5lSmsxWVi3XE7m1_"
+    },
+    {
+     "n": "Cuadrado",
+     "u": "ZIP",
+     "mb": 24,
+     "id": "17PysPNvMefIlgawGKc1NtFd1K22uN3eT"
+    }
+   ],
+   "k": "tokens"
+  },
+  {
+   "t": "Rangos y condecoraciones",
+   "s": "Troquel · PDF",
+   "b": [
+    {
+     "n": "Descargar",
+     "mb": 13,
+     "id": "1b_6hSii7nvP3zOO-zZvxlofqvg3wccGb",
+     "u": "PDF"
+    }
+   ],
+   "k": "rangos"
+  },
+  {
+   "t": "FAQ y notas de versión",
+   "s": "Dudas y cambios desde la 0.1",
+   "b": [
+    {
+     "n": "FAQ",
+     "mb": 0.1,
+     "id": "1iNEzoBT0tI0YMxhsQtT7wgVJ9_51JwoL",
+     "u": "PDF"
+    },
+    {
+     "n": "Notas de versión",
+     "mb": 0.2,
+     "id": "17qPGGi2_wy2tON2BxTUVpzwyXCT2zFIZ",
+     "u": "PDF"
+    }
+   ],
+   "k": "faq"
+  },
+  {
+   "t": "Cartas",
+   "s": "A4 para imprimir · elige las que necesites",
+   "o": "Elegir cartas",
+   "l": [
+    {
+     "g": "Marines",
+     "i": [
+      {
+       "n": "Ultramarines",
+       "mb": 49,
+       "id": "1E2kICk7fnswG3WZhii0FivF_b0RcFEAf",
+       "k": "ult"
+      },
+      {
+       "n": "Puños Imperiales",
+       "mb": 52,
+       "id": "1tMF0ajUU-bbWsglGLyhMnnLLyWOdS8Vt",
+       "k": "pun"
+      },
+      {
+       "n": "Ángeles Sangrientos",
+       "mb": 48,
+       "id": "1S_wCnU9t6yfBNgvDPmUlGirSShko1AsS",
+       "k": "ang"
+      }
+     ],
+     "k": "marines"
+    },
+    {
+     "g": "Eldar",
+     "i": [
+      {
+       "n": "Eldar",
+       "mb": 72,
+       "id": "1unKkkwDs2u7J22AfAyiNBXW5C80JXw4L"
+      }
+     ],
+     "k": "eldar"
+    },
+    {
+     "g": "Alienígenas",
+     "i": [
+      {
+       "n": "Alien · color",
+       "mb": 14,
+       "id": "1_Wkpyt1jW4ZAh9dMDRdc9fQCwCfY2UPm"
+      },
+      {
+       "n": "Alien · monocolor",
+       "mb": 15,
+       "id": "1YMgr1e-nnkuNu-wb3zRXDdnEWPJLTE6g"
+      },
+      {
+       "n": "Objetivo Dreadnought · color",
+       "mb": 8,
+       "id": "1FkqAuZheSA0o9QFu0Vvy3Aj5OVTD48T-"
+      },
+      {
+       "n": "Objetivo Dreadnought · monocolor",
+       "mb": 7,
+       "id": "1sUezcfWO5o61_3ldLZB-KWtbm-ZbbxVA"
+      }
+     ],
+     "k": "alien"
+    },
+    {
+     "g": "Sucesos",
+     "i": [
+      {
+       "n": "Sucesos",
+       "mb": 50,
+       "id": "16TQl7i7T4WTAmv_CXNzVdmzOPGFYNSxi"
+      },
+      {
+       "n": "Sucesos opcionales",
+       "mb": 21,
+       "id": "1Z2w4-HvjBwkQhQWy2LKCI3xdnItbQ_2T"
+      },
+      {
+       "n": "Sucesos Eldar",
+       "mb": 44,
+       "id": "1vq18_K-nHEkllO1fIo3HuRkeubqvTUse"
+      }
+     ],
+     "k": "sucesos"
+    },
+    {
+     "g": "Referencia",
+     "i": [
+      {
+       "n": "Cartas de referencia",
+       "mb": 7,
+       "id": "1_HDUoXzOukAvVP4JZrK-2AfVUluOYl11"
+      }
+     ],
+     "k": "referencia"
+    }
+   ],
+   "k": "cartas"
+  },
+  {
+   "t": "Fichas",
+   "s": "Troquel · elige las de tu escuadra",
+   "o": "Elegir fichas",
+   "l": [
+    {
+     "g": "Marines",
+     "i": [
+      {
+       "n": "Ultramarines",
+       "mb": 9,
+       "id": "1-8f5DQBPb8JlTkqKcJyXdq2EowjK-hca",
+       "k": "ult"
+      },
+      {
+       "n": "Puños Imperiales",
+       "mb": 9,
+       "id": "1E_q27FrWT7yZ-w_sy0nr0nDeE5-9QvVm",
+       "k": "pun"
+      },
+      {
+       "n": "Ángeles Sangrientos",
+       "mb": 9,
+       "id": "1Xjf0xczDpPn6vXqv3kSxoXwVi9cQPHDK",
+       "k": "ang"
+      }
+     ],
+     "k": "marines"
+    },
+    {
+     "g": "Objetivo Dreadnought",
+     "i": [
+      {
+       "n": "Ultramarines",
+       "mb": 5,
+       "id": "1KGizQeSu5JKVB7_Q-5iQ66OO34Kc36sl"
+      },
+      {
+       "n": "Puños Imperiales",
+       "mb": 5,
+       "id": "1Y06PYBI4nUpaYGcLDoxcIRyF0f6J-v3I"
+      },
+      {
+       "n": "Ángeles Sangrientos",
+       "mb": 5,
+       "id": "1Jpdib_XVV0nKE8o1h0jhafnknlHOiHKL"
+      }
+     ],
+     "k": "dreadnought"
+    },
+    {
+     "g": "Eldar",
+     "i": [
+      {
+       "n": "Eldar",
+       "mb": 10,
+       "id": "1O8z1XqCFW_ZxyTbrxMPsDJ0wS9pnkIXg"
+      }
+     ],
+     "k": "eldar"
+    },
+    {
+     "g": "Alienígenas",
+     "i": [
+      {
+       "n": "Alien",
+       "mb": 5,
+       "id": "1R3YdA8X1sw4xnpFIaeJTObXNrj80QAWW"
+      }
+     ],
+     "k": "alien"
+    }
+   ],
+   "k": "fichas"
+  }
+ ],
+ "hojas": {
+  "res": {
+   "turno": [
+    "1tuwNzvSCkRHFrASJ7jiqSfRAkFlrJ9Rx",
+    "1Z3t45eV-JhF0k8jWEy4LnixQuE8kS7g6"
+   ],
+   "figuras": [
+    "1gTU0R8COpn9IyGjXwbFJc24LL2SCzQFc",
+    "1257Bgx_YK-rWx3NrhhP7Tgkr7n_90akf"
+   ],
+   "cmar": [
+    "1R4Bi6SGmv25ps9QF7pP6BlZEwxq_L-Ie",
+    "1sBdKlNmYWJeX23rZFvox_MXzwjiU3r3Q"
+   ],
+   "eldar": [
+    "1TQXbFXvm3PBEFO7tUJfe8V1htO2isb2r",
+    "1QtFEWoDu3wUbGTb5QfwUfx4DXQdk3zSa"
+   ],
+   "celd": [
+    "1MIFxmeBaJhVSGNDns17wWSGCGv2LaVP2",
+    "1XtSqSvu1vaEvXeWIDRd07QDwe9KAVZlM"
+   ],
+   "dread": [
+    "1dkDLlKr0Lmeka0-VyMNVJiEFrEJzDFk1",
+    "1cc_lhgAzUMb0IXilDMECoqFkvd5YtcX7"
+   ]
+  },
+  "pj": {
+   "ult": [
+    "1CtzXFENemWJ_C67b2xHVPEhYAxhU-MJU",
+    "1SFZf1UbxZ0YGV5A-LD7znRprxW02BVW9"
+   ],
+   "pun": [
+    "1D3fV0-5UW3elvtB4vWXEEtFyiRpITpvq",
+    "1xu8NQY05dHn5Auk2ZLN7CoZ7tiEJloFC"
+   ],
+   "ang": [
+    "1epMyGo1iW5BQ2n5jaN6Qy4LmWUWo3N9w",
+    "1X4XP5i8yNwwwgQjhhYjerekhIx8AZb7L"
+   ],
+   "alien": [
+    "1i5fb17uEruIZfp2iIBGbzHl-OLfE08Ex",
+    "1vku44L_eG8Ww9tcLmxEtjTePW1aTuowG"
+   ],
+   "eldarj": [
+    "1nx0fS9By6m6Y8eJpSph7j019innQ_uda",
+    "1q-tzh0WW_93Uxr-H8UVcJ5niXblb9ftF"
+   ],
+   "ult-dr": [
+    "17JbgH4wzFAjQXXd4A_-i_6nDRG8SbrQP",
+    "1doKAvCmF7rVRvwf_cmfXsRsb0tTmhPvH"
+   ],
+   "pun-dr": [
+    "1CiX-5SSz8WAiVKvOSferrWybSbE12OFt",
+    "1oKK_jcWjhXzvbIyEvd3d5LZwU3KU7lFS"
+   ],
+   "ang-dr": [
+    "1DNJmyBuvU5eXzXWCl90SEwtQSexowmS9",
+    "1ctYAW1yWVHfpYieUEXkG3MgAxbw5dHkB"
+   ]
+  }
+ }
+}
