@@ -1,7 +1,7 @@
 /* Cruzada Omega · partículas por sección (canvas 2D, una capa por sección).
    Solo se anima la sección visible; en "reducir movimiento" se dibuja un fotograma fijo. */
 (()=>{
-const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const reduce=CWOmov.menos;
 const small=matchMedia("(max-width:820px)").matches;
 const R=Math.random,TAU=Math.PI*2;
 const sprites={};

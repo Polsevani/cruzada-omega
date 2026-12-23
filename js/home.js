@@ -1,6 +1,8 @@
 /* Inicio: radar, partículas por sección, pasillo y descargas */
 (()=>{
 const reduce=CWO.reduce;
+// si el dispositivo pide menos animaciones y el visitante aún no ha elegido, se le ofrece verlas
+if(CWOmov.sys&&!CWOmov.elegido){const n=document.createElement("p");n.className="avmov";n.innerHTML='Tu dispositivo tiene las animaciones reducidas (ahorro de batería o accesibilidad). <button type="button">Ver animaciones</button>';n.querySelector("button").addEventListener("click",()=>CWOmov.poner(true));document.querySelector("#inicio .ctas").after(n)}
 // Radar: contactos que va detectando el barrido
 {const hero=document.getElementById("inicio"),ro=document.getElementById("ro"),sw=hero.querySelector(".sweep"),
   sgs=[...hero.querySelectorAll(".sg")],ts=sgs.map(g=>parseFloat(g.querySelector(".blip").style.animationDelay)*1000);

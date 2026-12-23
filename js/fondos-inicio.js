@@ -2,7 +2,7 @@
    El plano oscila despacio y sigue un poco al ratón; en los circuitos solo se mueven los pulsos.
    Todo se detiene cuando la sección no está a la vista. */
 (()=>{
-const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches,TAU=Math.PI*2;
+const reduce=CWOmov.menos,TAU=Math.PI*2;
 // azar con semilla: el dibujo es siempre el mismo
 const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 function mount(box,paint,anim,live){

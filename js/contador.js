@@ -1,6 +1,7 @@
 /* Contador de descargas (GoatCounter): cuenta los clics en enlaces de Drive.
    Un solo escuchador para toda la página: vale también para enlaces creados después. */
 (()=>{
+if(window.CWOcontador)return;window.CWOcontador=true; // la web cambia de sección sin recargar: se instala una sola vez
 const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const nombre=a=>{
   const l=a.getAttribute("aria-label");

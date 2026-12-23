@@ -23,7 +23,7 @@ main{margin-left:var(--sw);min-height:100vh}
 @keyframes blink{50%{opacity:0}}
 @keyframes drB{from{transform:translate3d(3%,1%,0) scale(1.08)}to{transform:translate3d(-3%,-2%,0) scale(1.02)}}
 @keyframes pulse{0%,100%{opacity:.3}50%{opacity:.75}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+html.rm *,html.rm *::before,html.rm *::after{animation:none!important;transition:none!important}html.rm{scroll-behavior:auto}
 
 .hud{position:relative;border:1px solid var(--line);border-radius:8px;background:rgba(13,24,19,.82);transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden}
 .hud::before{content:"";position:absolute;inset:6px;pointer-events:none;opacity:0;transform:scale(1.08);transition:opacity .25s,transform .25s;
@@ -99,7 +99,7 @@ html.tr-in.tr-open .shutter i.t{transform:translateY(-101%)}
 html.tr-in.tr-open .shutter i.b{transform:translateY(101%)}
 html.tr-in.tr-open .shutter p{opacity:0;transition-delay:0s}
 html.tr-in:not(.tr-open) .shutter i{transition:none}
-@media (prefers-reduced-motion:reduce){.shutter{display:none}}
+html.rm .shutter{display:none}
 
 /* ===== Cabecera propia de cada página ===== */
 .phead{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line);padding:clamp(56px,9vw,120px) max(4vw,16px) clamp(40px,6vw,72px)}
@@ -164,7 +164,7 @@ html.cwo-ret,html.cwo-ret *{cursor:none!important}
 #cwo-ret.dn i:nth-child(1){transform:translate(7px,7px)}#cwo-ret.dn i:nth-child(2){transform:translate(-7px,7px)}#cwo-ret.dn i:nth-child(3){transform:translate(7px,-7px)}#cwo-ret.dn i:nth-child(4){transform:translate(-7px,-7px)}
 .holo-k{text-shadow:0 0 8px rgba(76,240,143,.8);animation:holok 4s steps(1) infinite}
 @keyframes holok{0%,92%{transform:none;opacity:1}93%{transform:translateX(3px);opacity:.55}95%{transform:translateX(-2px);opacity:.9}97%{opacity:.45}}
-@media(prefers-reduced-motion:reduce){.holo-k{animation:none}}
+html.rm .holo-k{animation:none}
 
 /* descargas aún sin enlace */
 .btn.off,.hud.off{opacity:.4;filter:grayscale(.75);pointer-events:none}
@@ -172,3 +172,4 @@ html.cwo-ret,html.cwo-ret *{cursor:none!important}
 /* en ventanas modales el cursor nativo vuelve a verse */
 html.cwo-ret dialog,html.cwo-ret dialog *{cursor:auto!important}html.cwo-ret dialog button,html.cwo-ret dialog a,html.cwo-ret dialog [role=button]{cursor:pointer!important}
 #cwo-ret.hide{opacity:0!important}
+.snd.anim{grid-column:1/-1}

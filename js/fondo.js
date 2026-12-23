@@ -2,7 +2,7 @@
    Fijos detrás del contenido, con líneas de escaneo y viñeta. En "reducir movimiento" se dibuja un solo fotograma. */
 (()=>{
 const main=document.querySelector("main[data-fondo]");if(!main)return;
-const kind=main.dataset.fondo,reduce=matchMedia("(prefers-reduced-motion:reduce)").matches,R=Math.random;
+const kind=main.dataset.fondo,reduce=CWOmov.menos,R=Math.random;
 const box=document.createElement("div");box.className="cbg";box.setAttribute("aria-hidden","true");box.innerHTML="<div><canvas></canvas><i></i></div>";main.prepend(box);
 const cv=box.querySelector("canvas"),c=cv.getContext("2d");let w=0,h=0,S={};
 const MSG=["SISTEMA ONLINE","ESCÁNER ACTIVO","BLIPS DETECTADOS","SELLANDO ESCOTILLA 04","PRESIÓN ESTABLE","CONTACTO ALIEN","ORDEN CONFIRMADA","RECARGANDO ARMA PESADA","SECTOR LIMPIO","SEÑAL PERDIDA","CÁMARA 07 SIN SEÑAL","REFUERZOS EN CAMINO"];

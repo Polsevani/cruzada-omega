@@ -1,6 +1,6 @@
 /* Libro de Misiones: calor al pasar el ratón por la portada y parallax por capas con el scroll */
 (()=>{const sec=document.getElementById("misiones");if(!sec)return;
-  const st=sec.querySelector(".cstage"),pa=sec.querySelector(".pa"),pb=sec.querySelector(".pb"),pe=sec.querySelector(".pe"),ha=document.getElementById("heatA"),reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const st=sec.querySelector(".cstage"),pa=sec.querySelector(".pa"),pb=sec.querySelector(".pb"),pe=sec.querySelector(".pe"),ha=document.getElementById("heatA"),reduce=CWOmov.menos;
   const SFX=()=>window.cwoSFX;
   const hot=(on,mouse)=>{sec.classList.toggle("heat",on);const S=SFX();S&&(on?S.heatOn():S.heatOff());if(mouse&&!reduce){st.classList.toggle("hot",on);try{on?ha.beginElement():ha.endElement()}catch(e){}}};
   st.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")hot(true,true)});

@@ -1,6 +1,6 @@
 /* Esquemas del Libro de Reglas dibujados con SVG y animados (se montan al ver la figura) */
 (function(){
-const NS="http://www.w3.org/2000/svg",RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const NS="http://www.w3.org/2000/svg",RM=false; /* los esquemas explican la regla con el movimiento: se animan siempre */
 const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
 const CS=48,REFW=30+8*CS+8;
 const OUT="#6f5fa8";const GR="rgba(110,230,190,.32)",GN="#6ee69a",RD="#ff6b6b",WL="#ecd9a0";
@@ -80,9 +80,15 @@ function dread(f,cols=6,rows=5,WL=[[0,1,6,1],[2,3,3,3],[5,3,6,3],[2,3,2,5]],lab)
   return {b,cap,P,cell,block,num,run};
 }
 /* reacción a la granada: el Orko pasa a "A" y el Gretchin a "B"; la letra queda en la esquina */
-function mueve(base){return f=>{const play=base(f);return function(){play();
+function mueve(base){return f=>{const play=base(f);return function(){f.querySelectorAll(".mvf").forEach(e=>e.remove());play();
   const im=f.querySelectorAll("svg.sv image"),tx=[...f.querySelectorAll("svg.sv text")];
-  [[im[0],"A",1,-1,3400],[im[1],"B",1,0,4500]].forEach(([g,L,dx,dy,d])=>{const o={delay:RM?0:d,duration:RM?0:800,fill:"forwards",easing:"ease-in-out"};
+  [[im[0],"A",1,-1,3400],[im[1],"B",1,0,4500]].forEach(([g,L,dx,dy,d])=>{
+    /* queda una huella en la casilla de salida y una flecha hacia la de llegada */
+    const h=g.cloneNode();h.style.opacity=0;g.before(h);h.animate([{opacity:0},{opacity:.4}],{delay:d,duration:400,fill:"forwards"});
+    const X=+g.getAttribute("x")+g.getAttribute("width")/2,Y=+g.getAttribute("y")+g.getAttribute("height")/2,q=Math.hypot(dx,dy),A=[X+dx/q*6,Y+dy/q*6],B=[X+dx*CS-dx/q*20,Y+dy*CS-dy/q*20],an=Math.atan2(dy,dx)*180/Math.PI,fl=el("g",{class:"mvf",opacity:0},g.parentNode);
+    el("line",{x1:A[0],y1:A[1],x2:B[0],y2:B[1],stroke:"#0b1a12","stroke-width":4,"stroke-dasharray":"6 4"},fl);el("polygon",{points:"8,0 -5,-7 -5,7",fill:"#0b1a12",transform:`translate(${B[0]} ${B[1]}) rotate(${an})`},fl);
+    fl.animate([{opacity:0},{opacity:.85}],{delay:d+700,duration:400,fill:"forwards"});
+    const o={delay:RM?0:d,duration:RM?0:800,fill:"forwards",easing:"ease-in-out"};
     g.animate([{transform:"translate(0px,0px)"},{transform:`translate(${dx*CS}px,${dy*CS}px)`}],o);
     const t=tx.find(e=>e.textContent===L);t&&t.animate([{transform:"translate(0px,0px)",fontSize:"30px"},{transform:"translate(-14px,-16px)",fontSize:"19px"}],o)})}}}
 const S={
@@ -612,13 +618,14 @@ function mount(root){
   root.querySelectorAll("figure.sch:not([data-ok])").forEach(f=>{
     const id=f.dataset.sch;f.dataset.ok=1;f.setAttribute("role","group");f.setAttribute("aria-label",ALT[id]);
     f.innerHTML=`<div class="stage"></div>${LEGS[id]||""}<button type="button" class="rep" title="Ver de nuevo">↻ Repetir animación</button>`;
-    const play=S[id](f);let done=false;
+    const play=S[id](f);let visto=false;
     /* regla general: la leyenda va a la derecha del esquema si hay sitio; todos los esquemas usan la misma escala */
     const rg=f.closest(".rg")||f,W=rg.clientWidth,side=W>=440;rg.classList.toggle("lr",side);rg.classList.toggle("lrw",W>=680);
     const sv=f.querySelector("svg.sv"),vb=sv.viewBox.baseVal,u=Math.min(1,((W-(side?196:70))||REFW)/REFW);const uu=side&&/^(dn_|arco$|los$|asalto$)/.test(id)?Math.min(u,(f.clientWidth-184)/vb.width):u;sv.style.width=(vb.width*uu)+"px";sv.style.height=(vb.height*uu)+"px";
-    const run=()=>{done=true;play()};
+    const run=()=>{visto=true;play()};
     f.querySelector(".rep").onclick=run;
-    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!done){run();io.disconnect()}}),{threshold:.5});io.observe(f);
+    /* empieza cuando el dibujo entero está a la vista y vuelve a empezar si se sale de la pantalla y se regresa */
+    const st=f.querySelector(".stage"),io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)visto=false;else if(e.intersectionRatio>=.9&&!visto)run()}),{threshold:[0,.9]});io.observe(st);
   });
 }
 window.CWOsch={mount};

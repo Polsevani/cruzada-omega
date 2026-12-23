@@ -2,7 +2,7 @@
    Un único sitio define el menú: para añadir "Mi cuenta" o "Comentarios" en el futuro, basta con tocar aquí. */
 (()=>{
 let PAGE=document.body.dataset.page||"inicio";
-const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const reduce=CWOmov.menos;
 const NAV=[
  ["inicio","index.html","Inicio","Portada y radar"],
  ["reglamento","reglamento.html","Reglamento","Libro de Reglas por capítulos"],
@@ -37,6 +37,7 @@ ${navInner()}
  <div class="ctl">
   <button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Activar sonido" title="Efectos de sonido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="w" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9.5l5 5M21 9.5l-5 5"/></svg><span>Sonido</span></button>
   <button class="snd mus" id="mus" type="button" aria-pressed="true" aria-label="Música de fondo" title="Música de fondo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="x" d="M3 3l18 18"/></svg><span>Música</span></button>
+  <button class="snd anim" id="anim" type="button" aria-pressed="${!CWOmov.menos}" title="Activar o reducir las animaciones"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 12L12 3.5"/><path d="M12 12l6 6"/><path class="x" d="M3 3l18 18"/></svg><span>Animaciones</span></button>
   <label class="vol">Volumen<input class="mvol" id="mvol" type="range" min="0" max="100" value="70" aria-label="Volumen de la música"></label>
  </div>
  <p class="ver"><b>v0.4.6</b> · fan no oficial</p>
@@ -105,7 +106,7 @@ async function go(u,push){
     // scripts de la página (las librerías comunes ya están cargadas)
     for(const sc of doc.body.querySelectorAll("script")){
       if(sc.src&&LIBS.test(sc.getAttribute("src"))&&document.querySelector('script[src="'+sc.getAttribute("src")+'"]'))continue;
-      await runScript(sc)}
+      const r=runScript(sc);if(!/^https?:/.test(sc.getAttribute("src")||""))await r} // lo externo (contador) no hace esperar
     observeBands();homeSpy();decodeTitle();window.CWO.ux&&window.CWO.ux.scan();
     if(u.hash){const t=document.getElementById(u.hash.slice(1));t&&t.scrollIntoView()}
     root.classList.remove("tr-out");root.classList.add("tr-in");
@@ -124,6 +125,7 @@ document.addEventListener("click",e=>{
 // Atrás y adelante. Si solo cambia el ancla (#) se queda en la página: el navegador ya se desplaza solo.
 const back=()=>{const u=new URL(location.href);if(u.pathname+u.search===cur)return;if(!SOFT.has(key(u))){location.reload();return}if(busy){setTimeout(back,250);return}go(u,false)};
 addEventListener("popstate",back);
+document.getElementById("anim").addEventListener("click",()=>CWOmov.poner(CWOmov.menos));
 // cada página puede dejar en CWO.hash lo que hay que hacer cuando cambia el ancla
 addEventListener("hashchange",()=>window.CWO.hash&&window.CWO.hash());
 
@@ -146,7 +148,7 @@ const dec=document.getElementById("dec");if(dec)window.CWO.decode(dec,dec.closes
 
 /* ===== Efectos elegidos: mira como cursor, máquina de escribir, descifrado, holograma, contador ===== */
 (function(){
-  const RM=matchMedia("(prefers-reduced-motion:reduce)").matches,FINE=matchMedia("(pointer:fine)").matches;
+  const RM=CWOmov.menos,FINE=matchMedia("(pointer:fine)").matches;
   // 1) Retícula de mira como cursor (solo ratón)
   if(FINE&&!RM&&!document.getElementById("cwo-ret")){
     const r=document.createElement("div");r.id="cwo-ret";r.setAttribute("aria-hidden","true");r.innerHTML="<i></i><i></i><i></i><i></i><u></u>";document.body.appendChild(r);

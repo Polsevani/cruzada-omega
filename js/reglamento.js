@@ -76,7 +76,7 @@ fetch(BKI.f).then(r=>r.json()).then(cs=>CWOvideo.load().catch(()=>[]).then(v=>{V
   box.addEventListener("click",e=>{if(!e.target.closest(".artg"))return;const v=AR()==="img"?"cod":"img";try{localStorage.setItem("cwo-ar",v)}catch(x){}applyAr()});
   /* botón flotante para volver arriba (los cuatro libros) */
   const up=document.createElement("button");up.type="button";up.className="toup";up.title="Volver arriba";up.setAttribute("aria-label","Volver arriba");up.innerHTML='<b aria-hidden="true">▲</b><span aria-hidden="true">Arriba</span>';
-  up.addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"}));
+  up.addEventListener("click",()=>scrollTo({top:0,behavior:CWOmov.menos?"auto":"smooth"}));
   document.body.appendChild(up);
   const showUp=()=>up.classList.toggle("on",scrollY>innerHeight*.8);addEventListener("scroll",showUp,{passive:true});showUp();
   /* Dreadnoughts (4.4): escáner táctico al verlos y vista ampliada al pulsar */

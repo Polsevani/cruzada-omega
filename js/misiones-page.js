@@ -50,7 +50,7 @@ Promise.all([fetch("data/misiones.json").then(r=>r.json()),fetch("data/tablero.j
     F.querySelector("#mclose").addEventListener("click",()=>{F.hidden=true;g.scrollIntoView({behavior:"smooth",block:"start"})});
     F.querySelector("#mzoom").addEventListener("click",()=>lb(n,`<img src="${m.map}" alt="Plano de la misión ${n}">`));
     setTimeout(()=>F.scrollIntoView({behavior:"smooth",block:"start"}),60)}
-  function type(el,txt){if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=txt;return}
+  function type(el,txt){if(CWOmov.menos){el.textContent=txt;return}
     let i=0;el.textContent="";const t=setInterval(()=>{i+=2;el.textContent=txt.slice(0,i);if(i>=txt.length)clearInterval(t)},14)}
   const ICB='<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".8"/><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".45"/></svg>';
   const ICR='<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 8.5l5 4 5-4M7 13l5 4 5-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
